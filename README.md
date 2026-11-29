@@ -22,7 +22,9 @@ Compatible with ZMK Studio.
 
 Flash MCU with a software generated in the actions section of Github. Later you can use ZMK Studio. 
 
-#### Keymap:
+#### Keymap
+
+![Colemak keymap and layers](assets/funkeeb-corne-colemak-keymap.png)
 
 
 
