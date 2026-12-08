@@ -1,5 +1,7 @@
 # FunkeeB - Corne V4 ProMicro Edition
 
+[FunkeeB website](https://funkeeb.awake-gem-8678.chatgpt.site/)
+
 ZMK config and relevant files for my custom built Corne v4 Promicro Edition by klouderone.
 
 This board is based on Corne v4 but uses ProMicro controller (nice!nano v2 clone) for more connection stability and ease of buiding.
